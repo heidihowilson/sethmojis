@@ -1,0 +1,8 @@
+{
+  "id": "sethmojis",
+  "name": "Sethmojis",
+  "summary": "Seth in the cast style re-performing reaction memes as Slack emojis. Static site in docs/ on GitHub Pages; public repo heidihowilson/sethmojis.",
+  "match": ["sethmoji", "sethmojis", "emoji", "meme generator"],
+  "overseer": { "tier": "work", "brief": ".porch/OVERSEER.md" },
+  "policy": { "deploy": "yolo", "deployCommands": ["^git push"] }
+}
