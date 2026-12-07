@@ -71,7 +71,7 @@ def main():
     retired = set(CFG.get("retired", []))
     notes = CFG.get("notes", {})
     items = []
-    for name, e in sorted(memes.items(), key=lambda kv: -added[kv[0]]):
+    for name, e in sorted(memes.items(), key=lambda kv: (-added[kv[0]], kv[0])):
         r = role(e["files"])
         if not r["emoji"]:
             continue
